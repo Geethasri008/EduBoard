@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<head>
+  <title>EduBoard - Student Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+  <nav>
+    <h1>EduBoard</h1>
+    <ul>
+      <li><a href="#">Dashboard</a></li>
+      <li><a href="#">Subjects</a></li>
+      <li><a href="#">Attendance</a></li>
+      <li><a href="#">Profile</a></li>
+      <li><a href="#">Settings</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <header>
+      <h2>Welcome, Geetha Sri</h2>
+      <div>
+        <i class="fa fa-bell" aria-hidden="true"></i>
+        <img  alt="User Avatar" />
+      </div>
+    </header>
+
+    <section>
+      <article>
+        <h3>GPA</h3>
+        <p>9.8</p>
+      </article>
+      <article>
+        <h3>Attendance</h3>
+        <p>92%</p>
+      </article>
+      <article>
+        <h3>Assignments Due</h3>
+        <p>4</p>
+      </article>
+      <article>
+        <h3>Total Credits</h3>
+        <p>120</p>
+      </article>
+    </section>
+
+    <section>
+      <h2>Subject Progress</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Subject</th>
+            <th>Progress</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Artificial Intelligence</td>
+            <td><progress value="85" max="100"></progress></td>
+          </tr>
+          <tr>
+            <td>Machine Learning</td>
+            <td><progress value="70" max="100"></progress></td>
+          </tr>
+          <tr>
+            <td>Advanced Data Structures</td>
+            <td><progress value="65" max="100"></progress></td>
+          </tr>
+          <tr>
+            <td>Cloud Computing</td>
+            <td><progress value="90" max="100"></progress></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Upcoming Deadlines</h2>
+      <ul>
+        <li><time datetime="2025-08-10">Aug 10</time> - Assignment 1 - Cloud Computing</li>
+        <li><time datetime="2025-08-12">Aug 12</time> - Lab Report - Machine Learning</li>
+        <li><time datetime="2025-08-15">Aug 15</time> - Project - Artificial Intelligence</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Student Profile</h2>
+      <ul>
+        <li> <span class="text">Name:</span> Geetha Sri</li>
+        <li> <span class="text">Roll No:</span> 2025AIML01</li>
+        <li> <span class="text">Email:</span> geetha@gmail.com</li>
+        <li> <span class="text">College:</span> Pragati Engineering College</li>
+        <li> <span class="text">Department:</span> AIML</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>&copy; 2025 EduBoard. All rights reserved.</p>
+    </footer>
+  </main>
+</body>
+</html>
